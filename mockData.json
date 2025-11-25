@@ -1,0 +1,12 @@
+{
+  "calendar": [
+    { "date": "2023-11-24", "events": ["Meeting A", "Meeting B", "Meeting C"] },
+    { "date": "2023-11-25", "events": ["Task Review", "Call D"] },
+    { "date": "2023-11-26", "events": ["Meeting E", "Meeting F", "Meeting G", "Meeting H"] }
+  ],
+  "tasks": [
+    { "id": 1, "title": "Prepare Report", "priority": "high", "status": "pending" },
+    { "id": 2, "title": "Email Follow-up", "priority": "medium", "status": "completed" },
+    { "id": 3, "title": "Plan Sprint", "priority": "high", "status": "pending" }
+  ]
+}
